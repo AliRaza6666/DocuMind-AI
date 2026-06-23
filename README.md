@@ -1,4 +1,4 @@
-# PDF QnA
+# DocuMind AI
 
 This is a Streamlit app that lets you upload a PDF and ask questions about it using a retrieval-augmented generation flow.
 

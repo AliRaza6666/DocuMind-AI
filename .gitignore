@@ -1,0 +1,9 @@
+.env
+temp.pdf
+__pycache__/
+*.pyc
+.streamlit/
+.venv/
+venv/
+env/
+.pytest_cache/
