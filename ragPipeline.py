@@ -47,8 +47,6 @@ def store_in_chroma(texts,session_id):
 embedding_fn = embedding_functions.SentenceTransformerEmbeddingFunction(
     model_name="all-MiniLM-L6-v2"
 )
-#loads everything before first query
-embedding_fn(["warmup text"])
 llm = HuggingFaceEndpoint(
     repo_id="meta-llama/Meta-Llama-3-8B-Instruct",
     huggingfacehub_api_token=token,
