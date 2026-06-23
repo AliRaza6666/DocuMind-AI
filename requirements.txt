@@ -9,3 +9,4 @@ chromadb
 python-dotenv
 sentence-transformers
 scikit-learn
+protobuf<5
